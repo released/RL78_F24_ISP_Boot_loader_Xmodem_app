@@ -59,7 +59,7 @@ Configuration steps are in the
 
 Open `RL78_F24_ISP_Boot_loader_Xmodem_app.mtpj` in CS+ with the installed CC-RL toolchain, then select **Build / Rebuild**.
 
-The project hooks generate and check the selected image. The optional command-line wrapper is [`build.ps1`](build.ps1).
+The existing CS+ project hooks generate and check the selected image automatically.
 
 | File under DefaultBuild | Use |
 | --- | --- |

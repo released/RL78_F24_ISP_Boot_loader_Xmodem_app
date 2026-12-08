@@ -61,7 +61,7 @@ R7F124FPJ5xFB 的 XMODEM-CRC128 App。此專案包含自己的來源碼、設定
 
 以 CS+ 與已安裝的 CC-RL toolchain 開啟 `RL78_F24_ISP_Boot_loader_Xmodem_app.mtpj`，執行 **Build／Rebuild**。
 
-專案鉤子會產生並檢查所選映像。[`build.ps1`](build.ps1) 是選用的命令列入口。
+CS+ 既有工程 hooks 會自動產生並檢查所選映像。
 
 | DefaultBuild 內的檔案 | 用途 |
 | --- | --- |
